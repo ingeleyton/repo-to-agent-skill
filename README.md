@@ -17,23 +17,37 @@ This repository is not a Streamlit app and does not ship executables. It is a se
 
 ## Install
 
-Clone this repository into your Codex skills directory:
+Install with the open agent skills CLI:
+
+```bash
+npx skills add ingeleyton/repo-to-agent-skill --global --skill repo-to-agent-skill -y
+```
+
+List the skill without installing:
+
+```bash
+npx skills add ingeleyton/repo-to-agent-skill --list
+```
+
+Install to a project instead of globally by running this inside the project and omitting `--global`:
+
+```bash
+npx skills add ingeleyton/repo-to-agent-skill --skill repo-to-agent-skill -y
+```
+
+Install for all detected agents:
+
+```bash
+npx skills add ingeleyton/repo-to-agent-skill --all --global
+```
+
+After installing, restart Codex so it reloads available skills.
+
+Manual install is also supported:
 
 ```bash
 mkdir -p ~/.codex/skills
-git clone <your-new-repo-url> ~/.codex/skills/repo-to-agent-skill
-```
-
-Or copy the folder manually:
-
-```bash
-cp -R repo-to-agent-skill ~/.codex/skills/repo-to-agent-skill
-```
-
-Validate the installed skill:
-
-```bash
-python3 ~/.codex/skills/repo-to-agent-skill/scripts/validate_skill.py \
+git clone https://github.com/ingeleyton/repo-to-agent-skill.git \
   ~/.codex/skills/repo-to-agent-skill
 ```
 
@@ -103,21 +117,6 @@ python3 scripts/validate_skill.py path/to/skill-folder
 - Work output is ignored by Git via `.gitignore`.
 - The analyzer does not execute repository code.
 - Generated skills should still be reviewed before use.
-
-## Preparing a New GitHub Repository
-
-This checkout has no remote configured after cleanup. Create a new empty GitHub repository, then run:
-
-```bash
-git status
-git add .
-git commit -m "Create repo-to-agent-skill"
-git branch -M main
-git remote add origin https://github.com/<your-user>/<your-new-repo>.git
-git push -u origin main
-```
-
-Do not add the original downloaded repository as a remote.
 
 ## Validation
 
