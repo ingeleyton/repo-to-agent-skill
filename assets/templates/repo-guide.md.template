@@ -1,0 +1,43 @@
+# {{Repository Name}} Guide
+
+## Repository Purpose
+
+{{Short factual purpose based on README, manifests, and implementation.}}
+
+## Setup
+
+```bash
+{{install-command}}
+```
+
+## Important Paths
+
+| Path | Use |
+| --- | --- |
+| `{{path}}` | {{why it matters}} |
+
+## Core Commands
+
+| Task | Command | Notes |
+| --- | --- | --- |
+| Install | `{{command}}` | {{notes}} |
+| Test | `{{command}}` | {{notes}} |
+| Build | `{{command}}` | {{notes}} |
+
+## Main Workflows
+
+### {{Workflow Name}}
+
+1. {{step}}
+2. {{step}}
+3. Verify with `{{command}}`.
+
+## API or Architecture Notes
+
+{{Keep this section concise and repo-specific.}}
+
+## Troubleshooting
+
+| Symptom | Likely Cause | Fix |
+| --- | --- | --- |
+| {{symptom}} | {{cause}} | {{fix}} |

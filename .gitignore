@@ -1,0 +1,20 @@
+# Python/cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Skill work output
+.repo-skill-work/
+generated-skills/
+*.zip
+
+# Local environments
+.env
+.venv/
+venv/
+
+# Editor/OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

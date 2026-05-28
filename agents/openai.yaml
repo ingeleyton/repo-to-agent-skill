@@ -1,0 +1,7 @@
+interface:
+  display_name: "Repo to Agent Skill"
+  short_description: "Create skills from GitHub repos"
+  default_prompt: "Use $repo-to-agent-skill to create a Codex skill from this GitHub repository: "
+
+policy:
+  allow_implicit_invocation: true

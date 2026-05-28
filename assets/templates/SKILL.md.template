@@ -1,0 +1,46 @@
+---
+name: {{skill-name}}
+description: {{trigger-description}}
+---
+
+# {{Skill Title}}
+
+Use this skill when working with {{repository-name}}.
+
+## First Steps
+
+1. Inspect the local repository or clone it if needed.
+2. Read the project README and the relevant reference listed below.
+3. Run the repo's safe validation command before changing behavior.
+
+## Core Workflows
+
+### {{Workflow 1}}
+
+- Start from `{{path-or-command}}`.
+- Check `{{key-file-or-symbol}}`.
+- Verify with `{{validation-command}}`.
+
+### {{Workflow 2}}
+
+- Start from `{{path-or-command}}`.
+- Check `{{key-file-or-symbol}}`.
+- Verify with `{{validation-command}}`.
+
+## References
+
+- `references/repo-guide.md`: Load when you need architecture, command, API, or troubleshooting detail for this repository.
+
+## Pitfalls
+
+- Do not edit generated or vendored files.
+- Do not assume optional credentials exist.
+- Prefer repository-provided commands over invented commands.
+
+## Validation
+
+Run:
+
+```bash
+{{validation-command}}
+```
